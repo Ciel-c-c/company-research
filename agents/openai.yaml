@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Research"
+  short_description: "Evidence-driven commercial company analysis"
+  default_prompt: "Use $company-research to produce a Standard commercial analysis of this company."
